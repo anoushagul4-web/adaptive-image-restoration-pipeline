@@ -1,0 +1,11 @@
+file,clean_original,damage_added,source
+noise1.png,coffee.png,Gaussian noise (synthetic),scikit-image sample data: skimage.data.coffee
+noise2.png,chelsea.png,salt and pepper (synthetic),scikit-image sample data: skimage.data.chelsea
+blur1.png,astronaut.png,blur (synthetic),scikit-image sample data: skimage.data.astronaut
+blur2.png,rocket.png,blur (synthetic),scikit-image sample data: skimage.data.rocket
+haze1.png,coffee.png,haze (synthetic),scikit-image sample data: skimage.data.coffee
+haze2.png,astronaut.png,haze (synthetic),scikit-image sample data: skimage.data.astronaut
+uneven1.png,chelsea.png,uneven illumination (synthetic),scikit-image sample data: skimage.data.chelsea
+uneven2.png,coffee.png,uneven illumination (synthetic),scikit-image sample data: skimage.data.coffee
+combined1.png,astronaut.png,low light + Gaussian noise (synthetic),scikit-image sample data: skimage.data.astronaut
+combined2.png,chelsea.png,haze + Gaussian noise (synthetic),scikit-image sample data: skimage.data.chelsea

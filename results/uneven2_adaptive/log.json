@@ -1,0 +1,46 @@
+{
+  "mode": "adaptive",
+  "measures": {
+    "impulse": 4.166666666666667e-06,
+    "sigma": 2.006968408215761,
+    "dark_channel": 0.06610222160816193,
+    "saturation": 0.732377205882353,
+    "mean_L": 0.2927749346405229,
+    "unevenness": 0.48821956524643967,
+    "contrast": 0.7607843137254903,
+    "sharpness": 956.591322702834
+  },
+  "detected": {
+    "impulse": false,
+    "gaussian": false,
+    "haze": false,
+    "dark": true,
+    "uneven": false,
+    "low_contrast": false,
+    "blur": false
+  },
+  "stages": [
+    "light"
+  ],
+  "parameters": {
+    "impulse_thr": 0.005,
+    "noise_thr": 6.0,
+    "haze_thr": 0.25,
+    "sat_thr": 0.45,
+    "dark_thr": 0.35,
+    "uneven_thr": 0.55,
+    "contrast_thr": 0.56,
+    "blur_thr": 120.0,
+    "patch": 15,
+    "omega": 0.85,
+    "t_min": 0.2,
+    "t_min_noisy": 0.45,
+    "clahe_clip": 2.0,
+    "clahe_grid": 8,
+    "gamma_target": 0.38,
+    "nlm_h": 0.55,
+    "usm_sigma": 1.5,
+    "usm_amount": 0.8
+  },
+  "seconds": 0.312
+}
